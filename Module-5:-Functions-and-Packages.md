@@ -44,3 +44,15 @@ sum function
 - Note: The tutor used some other user-friendly local python ide (similar to  Colab or jupyter notebook), so don’t press the panic button looking at the new coding interface.  You can comfortably run the same code on collab/jupyter notebook (or any python environment) and it will work.
 
 [Functions Tutorial](https://youtu.be/j2xhtI0WTew)
+
+# Methods
+- In Python, everything is an object (be it a list, string etc). 
+
+- A method in Python is somewhat similar to function the only difference is that a method is dependent on the object while a function is independent of the object.
+
+- Can you recall we had used a function len() in the earlier modules? Well, this is a function. len() can be used on list, tuple, strings, dictionaries, etc. to get the number of elements in them. While append() is a method that is associated with list only. You cannot use append() method on any of tuple, strings or dictionaries. This append() is associated with list data type only.
+
+- Objects have various methods associated with it (depending on type of the object)
+
+![method](https://user-images.githubusercontent.com/65155038/156880288-ae6c03fa-389e-4241-a3ec-07bfea285ff0.png)
+
