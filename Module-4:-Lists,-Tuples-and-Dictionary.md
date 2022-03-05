@@ -62,3 +62,33 @@ A = (‘Brush’, ‘Leuven’, 48851964400, 3.14, ‘Mom’)
 **Note:** The tutor in this video used python console. Nothing to worry here, you can use the same code and run it on jupyter notebook too.
 [Tuple tutorial](https://youtu.be/XQOWZidQSnE)
 
+# Introduction & Implementation of Dictionary in Python
+- Dictionary is an unordered collection of key-value pairs.
+ 
+- Real word dictionaries are a good analogy to understand them: they contain a list of items(words), each item has a key(the word) and a value(the word’s meaning).
+
+- It generally is used when we have a huge amount of data.
+ 
+- It is defined within braces with each item being in the form of key: value pair. Syntax 
+```
+my_dict = {
+"key1":"value1",
+"key2":"value2",
+}
+```
+
+## Tutorial on Dictionaries
+For the time being ignore the video after 4 minutes and 18 seconds. Don’t worry if you don’t understand stuffs after 4 minutes and 18 seconds. You will learn that soon.
+
+[Dictionary Tutorial](https://youtu.be/ZEZdys-fHDw)
+
+- The keys in a dictionary must always be unique and immutable. This is the reason dictionary keys can be String but not List.
+
+- On the other hand, Values in a dictionary can be of any datatype and can be duplicated
+
+- Dictionary keys are case sensitive, same name but different cases of Key will be treated distinctly.
+
+Example:
+
+![dict](https://user-images.githubusercontent.com/65155038/156879399-3c6bdc13-a8c4-40f2-bb61-2b503c32b47a.png)
+
