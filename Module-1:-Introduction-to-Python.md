@@ -33,3 +33,5 @@ One of the popular toolkits that data scientists use to run their python scripts
 
 Incase, if you are opening the video on youtube link, you may start from 24 secs and watch till 3 mins 10 secs (rest will be covered later)
 There seems to some issue with visibility in the video with print function. Print function is usually used as follows print(z) However, in the video it appears to be print.(z). due to screen recording issue, so please use the correct one i.e print(z)
+## How to Add and Execute Code in Google Colab?
+​[https://www.youtube.com/watch?v=gxgARwAOapw&t=4s](https://www.youtube.com/watch?v=gxgARwAOapw&t=4s)
