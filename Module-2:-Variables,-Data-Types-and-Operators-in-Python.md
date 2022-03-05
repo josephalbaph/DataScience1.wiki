@@ -1,8 +1,47 @@
 # Module 2: Variables, Data Types and Operators in Python
-## Comments
+# Comments
 - When writing code in Python, it’s important to make sure that your code can be easily understood by others, say by your friend who wants to see your code.
 - Python ignores everything after the hash mark and up to the end of the line. You can insert them anywhere in your code!
 - A shortcut for adding comments is by using CTRL + /
 
 ![comment](https://user-images.githubusercontent.com/65155038/156874002-2fb10ab2-8768-408d-92ed-431ae5cb3207.png)
 
+# Operators
+- Operators are used to perform simple operations such as additions, comparisons etc on variables and values.
+- Python supports the following types of operators, we will be looking at some of the commonly used operators.
+## Arithmetic Operator
+We can perform some basic arithmetic operations such as additions, subtraction, multiplication etc using python
+
+Example:
+```
+x = 2
+y = 3
+x +  y # addition
+x * y  # multiplication
+```
+![exp](https://user-images.githubusercontent.com/65155038/156874259-782511de-4e8b-4989-944a-2b4afbe7401f.png)
+
+Snapshot of basic arithmetic operations on notebook
+
+## Arithmetic Operators, Meanings & Examples
+
+![pasted image 0](https://user-images.githubusercontent.com/65155038/156874444-a4bf0a34-3f14-4f9d-9a28-0200a1c5395a.png)
+
+## Comparison Operator
+- These are used to compare two values
+- Gives a boolean result (True/False)
+
+![comparison](https://user-images.githubusercontent.com/65155038/156874532-afef6b2d-db52-43a7-b0a9-593ed0057e23.png)
+
+## Comparison Operators, Meanings & Examples
+
+![pasted image 0](https://user-images.githubusercontent.com/65155038/156874573-6406bb9f-1b80-406c-98c9-3f5418e719d4.png)
+
+## Logical Operator
+- Logical operators are used to combine conditional statements
+- Gives a boolean result (True/False)
+
+![pasted image 0](https://user-images.githubusercontent.com/65155038/156874594-a80a058f-4ea6-458e-a46d-18c47e16ed99.png)
+
+![pasted image 0](https://user-images.githubusercontent.com/65155038/156874618-787296d7-dd06-46c6-ac88-59b5f40ea5b9.png)
+​
