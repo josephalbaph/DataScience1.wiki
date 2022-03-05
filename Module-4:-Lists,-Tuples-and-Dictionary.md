@@ -28,3 +28,25 @@ A = ["Morning Walk", "Leuven", 48851964400, 3.14, "Mom"]
 **Note:** The tutor in this video used python console. Nothing to worry here, you can use the same code and run it on jupyter notebook too.
 
 [List Tutorial](https://youtu.be/pP91kLR5cnE)
+
+# List Methods
+## append()
+In Python, you can add values to the end of a list using the .append() method.
+
+![image](https://user-images.githubusercontent.com/65155038/156878842-3b3636e4-acc3-49c3-a86d-5a4dcfecf7d0.png)
+
+## count()
+The .count() Python list method searches a list for whatever search term it receives as an argument, then returns the number of matching entries found.
+
+![image](https://user-images.githubusercontent.com/65155038/156878882-1c1d25dc-6f5d-42e4-81b4-f86bd5fbb5e4.png)
+
+## len()
+The Python len() function can be used to determine the number of items found in the list it accepts as an argument.
+
+![image](https://user-images.githubusercontent.com/65155038/156878921-845e91e7-f752-4c46-94df-c61212457101.png)
+
+## sort()
+The .sort() Python list method will sort the contents of whatever list it is called on. Numerical lists will be sorted in ascending order, and lists of Strings will be sorted into alphabetical order. It modifies the original list, and has no return value. 
+
+![image](https://user-images.githubusercontent.com/65155038/156878953-6f1ca4e6-68bf-476c-8ecd-8a3aedb46d6d.png)
+
