@@ -27,6 +27,7 @@ Snapshot of basic arithmetic operations on notebook
 
 ![pasted image 0](https://user-images.githubusercontent.com/65155038/156874444-a4bf0a34-3f14-4f9d-9a28-0200a1c5395a.png)
 
+
 ## Comparison Operator
 - These are used to compare two values
 - Gives a boolean result (True/False)
@@ -45,3 +46,15 @@ Snapshot of basic arithmetic operations on notebook
 
 ![pasted image 0](https://user-images.githubusercontent.com/65155038/156874618-787296d7-dd06-46c6-ac88-59b5f40ea5b9.png)
 ​
+# Variables
+- A variable can be considered as a storage container for data.
+- Every variable will have a name.
+- It is a good way to store information while making it easy to refer to that information in our code later.
+- For instance, instead of working with the number 3.14, we can assign it to a variable pi and use it as many times as we want in our code (wherever required).
+- The equal sign (=) is used to assign values to variables.
+- The syntax for assigning values to a variable is as follows: Variable name = value or information.
+- Example:
+```
+x = 5
+y = "John"
+```
