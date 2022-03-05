@@ -35,3 +35,12 @@ Incase, if you are opening the video on youtube link, you may start from 24 secs
 There seems to some issue with visibility in the video with print function. Print function is usually used as follows print(z) However, in the video it appears to be print.(z). due to screen recording issue, so please use the correct one i.e print(z)
 ## How to Add and Execute Code in Google Colab?
 ​[https://www.youtube.com/watch?v=gxgARwAOapw&t=4s](https://www.youtube.com/watch?v=gxgARwAOapw&t=4s)
+
+## Write Your First Python Program
+Now you already know how to print 'Hello World!' in Python. Let's do a small exercise. Open your Jupyter Notebook or Colab Notebook or any other Python IDE.
+
+Write a Python program to print the given statement.
+"Hello, DPhi! Today I have executed my very first Python program. Thanks!"
+```
+print("Hello, DPhi! Today I have executed my very first Python program. Thanks!")
+```
