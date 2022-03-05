@@ -1,4 +1,3 @@
-# Module 2: Variables, Data Types and Operators in Python
 # Comments
 - When writing code in Python, it’s important to make sure that your code can be easily understood by others, say by your friend who wants to see your code.
 - Python ignores everything after the hash mark and up to the end of the line. You can insert them anywhere in your code!
@@ -58,3 +57,14 @@ Snapshot of basic arithmetic operations on notebook
 x = 5
 y = "John"
 ```
+# Input and Output
+## Print Function
+
+![image (3)](https://user-images.githubusercontent.com/65155038/156875542-17f860ca-894d-4d73-b9bd-4215aa92c501.png)
+
+## Input Function
+
+![image (4)](https://user-images.githubusercontent.com/65155038/156875558-9dd5762e-b27f-4c8d-8e09-4bf3e2a40df8.png)
+
+![image (5)](https://user-images.githubusercontent.com/65155038/156875615-9fe6d2a6-164e-438d-8aff-21b71af2b3ef.png)
+
