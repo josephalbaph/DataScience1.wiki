@@ -6,8 +6,7 @@
 - **The actual definition of what constitutes a "type" varies among programming languages.** Talking about Python, there are basic data types like int, float, string etc. You can use the built-in types like list, set etc. which we will be covering in this session.
 - Calling these data types as data structures won’t be wrong because there is no major difference between the two in Python.
 # Data Types in Python
-- Before we proceed to discuss what data types in Python are, there are some basic questions that we would discuss.** What is data? **\
-​
+- Before we proceed to discuss what data types in Python are, there are some basic questions that we would discuss. **What is data?**
 - Let’s say you are going to meet a friend at her office. When you go to visit her office, the security guard asks you to make an entry in the register before you enter the office. A typical entry register asks for the following information –
 
 | Visitor's name | Visitor's phone number | Visitor's address | Entry time |
@@ -28,7 +27,7 @@
 - For further reading **:**
    - [operators and data types](https://www.dummies.com/programming/python/python-all-in-one-for-dummies-cheat-sheet/)
 
-​​- For practice and different data type examples, visit: ​
+- For practice and different data type examples, visit
    - [https://www.w3schools.com/python/python_datatypes.asp](https://www.w3schools.com/python/python_datatypes.asp)
 
 # Getting the Data Type
