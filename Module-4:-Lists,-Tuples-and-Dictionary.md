@@ -50,3 +50,15 @@ The .sort() Python list method will sort the contents of whatever list it is cal
 
 ![image](https://user-images.githubusercontent.com/65155038/156878953-6f1ca4e6-68bf-476c-8ecd-8a3aedb46d6d.png)
 
+# Introduction & Implementation of Tuple in Python
+- Tuple is also an ordered sequence of items as List. Tuple also holds multiple data types.
+- The only difference in Tuple & List is that Tuple is immutable; once created it cannot be changed. 
+- Creating a tuple is as simple as putting different comma-separated values within round brackets.
+- Example
+```
+A = (‘Brush’, ‘Leuven’, 48851964400, 3.14, ‘Mom’)
+```
+
+**Note:** The tutor in this video used python console. Nothing to worry here, you can use the same code and run it on jupyter notebook too.
+[Tuple tutorial](https://youtu.be/XQOWZidQSnE)
+
