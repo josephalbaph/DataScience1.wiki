@@ -25,8 +25,9 @@
    - Integer: whole numbers, positive or negative numbers. Eg: 100
    - Float: Floating-point numbers are real numbers, rational or irrational. In most cases, this means numbers with decimal fractions. Example: 123.45
    - String: Strings are sequences of characters, or text, enclosed in quotes. Example: "any text", “karen”
-- For further reading**:**
+- For further reading **:**
    - [operators and data types](https://www.dummies.com/programming/python/python-all-in-one-for-dummies-cheat-sheet/)
+
 ​​- For practice and different data type examples, visit: ​
    - [https://www.w3schools.com/python/python_datatypes.asp](https://www.w3schools.com/python/python_datatypes.asp)
 
@@ -34,8 +35,8 @@
 
 You can get the data type of any object by using the type( ) function:
 
-- **Numerical Types:**int (integer), float (decimal)
-- **Text Type:**str (string)
+- **Numerical Types:** int (integer), float (decimal)
+- **Text Type:** str (string)
 - **Boolean Type:** bool (True or False)
 
 ![type](https://user-images.githubusercontent.com/65155038/156876465-8d6423e3-f0e1-46b6-a0d6-dbb77a927042.png)
